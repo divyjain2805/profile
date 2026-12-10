@@ -20,7 +20,7 @@ export const personalInfo = {
     degree: "Bachelor of Technology, Computer Science & Engineering",
     timeline: "2023 – Present",
     location: "Pune, India",
-    cgpa: "7.96"
+    cgpa: "8.06"
   },
   stats: [
     { label: "DSA Problems Solved", value: "400+" },
